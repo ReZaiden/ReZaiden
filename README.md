@@ -58,6 +58,10 @@
 
 <div align="center">
 
+<a href="https://github.com/ReZaiden/django-backend-skill">
+  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=ReZaiden&repo=django-backend-skill&theme=dark&hide_border=true&border_color=00FFAA" alt="django-backend-skill"/>
+</a>
+
 <a href="https://github.com/ReZaiden/ReZaiden">
   <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=ReZaiden&repo=ReZaiden&theme=dark&hide_border=true&border_color=00FFAA" alt="ReZaiden"/>
 </a>
@@ -76,10 +80,6 @@
 
 <a href="https://github.com/ReZaiden/Gmail-Auto-Agent-with-LangGraph">
   <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=ReZaiden&repo=Gmail-Auto-Agent-with-LangGraph&theme=dark&hide_border=true&border_color=00FFAA" alt="Gmail-Auto-Agent-with-LangGraph"/>
-</a>
-
-<a href="https://github.com/ReZaiden/Python-Developer-Agent-with-crewai">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=ReZaiden&repo=Python-Developer-Agent-with-crewai&theme=dark&hide_border=true&border_color=00FFAA" alt="Python-Developer-Agent-with-crewai"/>
 </a>
 
 </div>
