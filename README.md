@@ -58,6 +58,10 @@
 
 <div align="center">
 
+<a href="https://github.com/ReZaiden/next-js-skills">
+  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=ReZaiden&repo=next-js-skills&theme=dark&hide_border=true&border_color=00FFAA" alt="next-js-skills"/>
+</a>
+
 <a href="https://github.com/ReZaiden/django-backend-skill">
   <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=ReZaiden&repo=django-backend-skill&theme=dark&hide_border=true&border_color=00FFAA" alt="django-backend-skill"/>
 </a>
@@ -76,10 +80,6 @@
 
 <a href="https://github.com/ReZaiden/proxy">
   <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=ReZaiden&repo=proxy&theme=dark&hide_border=true&border_color=00FFAA" alt="proxy"/>
-</a>
-
-<a href="https://github.com/ReZaiden/Gmail-Auto-Agent-with-LangGraph">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=ReZaiden&repo=Gmail-Auto-Agent-with-LangGraph&theme=dark&hide_border=true&border_color=00FFAA" alt="Gmail-Auto-Agent-with-LangGraph"/>
 </a>
 
 </div>
