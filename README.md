@@ -144,8 +144,8 @@
 
 [![Telegram Card](https://raw.githubusercontent.com/ReZaiden/ReZaiden/main/output/telegram-card.svg)](https://t.me/ReZaidenCH)
 
-**[↩️ دوباره رسیدیم به ۲۵۶اُمین روز سال😍🔥](https://t.me/ReZaidenCH/312)**  
-_2026-09-13_
+**[Django Backend Skill 🚀](https://t.me/ReZaidenCH/313)**  
+_2026-12-23_
 
 [View Channel →](https://t.me/ReZaidenCH)
 <!-- TELEGRAM_END -->
